@@ -1,0 +1,6 @@
+AnchorDate=2026-12-04
+HeadSeqNo=150
+HeadHash=1477b20cf84d5bf96f272aaf31e7163cdce4fe1672cd111481657584ad31629d
+EntryCount=150
+ScoringRuleVersion=v1
+AnchoredAtUtc=2026-12-04T11:04:40.7210699Z
