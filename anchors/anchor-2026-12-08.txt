@@ -1,0 +1,6 @@
+AnchorDate=2026-12-08
+HeadSeqNo=153
+HeadHash=e5ae7e77a3996c58e470a422c6cbaec1c540ec9ad5e58226c23b91f378dccbd8
+EntryCount=153
+ScoringRuleVersion=v1
+AnchoredAtUtc=2026-12-08T11:04:48.9129341Z
